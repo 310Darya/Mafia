@@ -32,18 +32,3 @@
 * `com.mafia.engine` — ядро игрового движка (`MafiaGame`, `GameContext`, `NightResolver`, `GameWinner`).
 * `com.mafia.ui` — консольное приложение `ConsoleApp` для демонстрационного прогона партии по `seed` и ручного пошагового режима.
 
----
-
-### Сборка и запуск
-
-**Требования:** Java 21, Apache Maven 3.8+.
-
-1. **Запуск модульных тестов (JUnit 5):**
-   ```bash
-   mvn test
-   ```
-2. **Запуск консольной демонстрации:**
-   Запустите метод `main` класса `com.mafia.ui.ConsoleApp` из IDE или через Maven:
-   ```bash
-   mvn compile exec:java -Dexec.mainClass="com.mafia.ui.ConsoleApp"
-   ```
